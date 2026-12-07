@@ -1,0 +1,19 @@
+BIBLIOTECA PARTICULAR — PÁGINA DE ENTRADA
+
+Arquivos:
+- index.html: página que abre automaticamente o site do Google Apps Script
+- apple-touch-icon.png: ícone para a tela inicial do iPhone
+- favicon.png: ícone do navegador
+
+Para publicar gratuitamente com GitHub Pages:
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo chamado biblioteca-particular.
+3. Deixe o repositório como Public e crie-o.
+4. Envie os três arquivos deste pacote para a página principal do repositório.
+5. No repositório, abra Settings > Pages.
+6. Em Build and deployment, escolha Deploy from a branch.
+7. Em Branch, selecione main e / (root), depois Save.
+8. Aguarde o GitHub mostrar o endereço publicado, parecido com https://SEU-USUARIO.github.io/biblioteca-particular/.
+
+Depois, abra esse endereço no Safari do iPhone, toque em Compartilhar > Adicionar à Tela de Início.
+Não altere nem publique a planilha Google Sheets. Esta página apenas redireciona para o endereço atual do Apps Script.
