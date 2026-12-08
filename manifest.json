@@ -4,19 +4,14 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FAFBF8",
-  "theme_color": "#FAFBF8",
+  "background_color": "#FAFAF8",
+  "theme_color": "#FAFAF8",
   "icons": [
     {
-      "src": "./apple-touch-icon.png?v=2",
-      "sizes": "512x512",
-      "type": "image/png",
+      "src": "./biblioteca-icon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "./favicon.png?v=2",
-      "sizes": "64x64",
-      "type": "image/png"
     }
   ]
 }
