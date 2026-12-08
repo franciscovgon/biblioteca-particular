@@ -8,6 +8,12 @@
   "theme_color": "#FAFAF8",
   "icons": [
     {
+      "src": "./apple-touch-icon.png?v=5",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
       "src": "./biblioteca-icon.svg?v=2",
       "sizes": "any",
       "type": "image/svg+xml",
