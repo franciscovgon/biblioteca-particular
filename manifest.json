@@ -4,17 +4,17 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#FAFAF8",
-  "theme_color": "#FAFAF8",
+  "background_color": "#FAFBF8",
+  "theme_color": "#FAFBF8",
   "icons": [
     {
-      "src": "./apple-touch-icon.png?v=5",
+      "src": "./biblioteca-icon.svg?v=3",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "./biblioteca-icon.svg?v=2",
+      "src": "./biblioteca-icon.svg?v=3",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
