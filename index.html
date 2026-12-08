@@ -3,29 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#702719">
+  <meta name="theme-color" content="#FAFBF8">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Biblioteca">
   <title>Biblioteca Particular</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=2">
-  <link rel="apple-touch-icon" sizes="512x512" href="./apple-touch-icon.png?v=2">
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png?v=3">
+  <link rel="apple-touch-icon" sizes="512x512" href="./apple-touch-icon.png?v=3">
   <link rel="manifest" href="./manifest.json?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,800&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; }
     body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background: #702719; color: #F5F1E8; font-family: Arial, sans-serif;
-      text-align: center; padding: 24px;
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      background: #FAFBF8;
+      color: #1C1A19;
+      text-align: center;
+      padding: 32px 22px;
     }
-    main { width: 100%; max-width: 360px; }
-    img { width: 104px; height: 104px; border-radius: 23px; }
-    h1 { font: normal 30px Georgia, serif; margin: 22px 0 10px; }
-    p { color: #E7DCD3; line-height: 1.5; margin: 0 0 26px; }
-    a {
-      display: inline-block; padding: 14px 22px; border-radius: 6px;
-      background: #F5F1E8; color: #702719; text-decoration: none;
-      font-size: 16px;
+    main {
+      width: 100%;
+      max-width: 760px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .brand-icon {
+      display: block;
+      width: 112px;
+      height: 112px;
+      border-radius: 21px;
+      object-fit: cover;
+      margin-bottom: 22px;
+    }
+    h1 {
+      margin: 0 0 18px;
+      color: #1C1A19;
+      font-family: "Bodoni Moda", "Didot", "Bodoni MT", Georgia, serif;
+      font-size: clamp(38px, 8vw, 72px);
+      font-weight: 800;
+      line-height: .98;
+      letter-spacing: -0.055em;
+      text-wrap: balance;
+    }
+    p {
+      margin: 0 0 26px;
+      color: #625D54;
+      font: 16px/1.5 Arial, sans-serif;
+    }
+    .open-catalog {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 6px;
+      background: #6F2417;
+      color: #FAFBF8;
+      text-decoration: none;
+      font: 600 15px Arial, sans-serif;
+      transition: background .2s ease;
+    }
+    .open-catalog:hover { background: #541B12; }
+    @media (max-width: 420px) {
+      .brand-icon { width: 96px; height: 96px; margin-bottom: 20px; }
+      h1 { max-width: 340px; }
     }
   </style>
   <script>
@@ -39,10 +84,10 @@
 </head>
 <body>
   <main>
-    <img src="./apple-touch-icon.png?v=2" alt="Ícone da Biblioteca Particular">
+    <img class="brand-icon" src="./apple-touch-icon.png?v=3" alt="Símbolo da Biblioteca Particular">
     <h1>Biblioteca Particular</h1>
     <p>Seu acervo pessoal.</p>
-    <a href="https://script.google.com/macros/s/AKfycbwFShZZ6gpns2jbdBSIWJ9hOVgUd4woWhGS9QtY6vEHvxLJBEvbsD_uo-Hxfsf2f6uZ/exec">Abrir catálogo</a>
+    <a class="open-catalog" href="https://script.google.com/macros/s/AKfycbwFShZZ6gpns2jbdBSIWJ9hOVgUd4woWhGS9QtY6vEHvxLJBEvbsD_uo-Hxfsf2f6uZ/exec">Abrir catálogo</a>
   </main>
 </body>
 </html>
